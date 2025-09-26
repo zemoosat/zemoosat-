@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إنشاء حساب - صيانة وتركيب الستالايت</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="header-inner"><div class="logo"><h1>📡 صيانة وتركيب الستالايت</h1></div></div></header>
+<nav class="topnav"><div class="container"><a href="index.html">الرئيسية</a><a href="register.html">إنشاء حساب</a><a href="login.html">تسجيل دخول</a></div></nav>
+<div class="container main">
+  <div class="content">
+    <div class="card">
+      <h2>إنشاء حساب جديد</h2>
+      <p class="note">سيتم حفظ الحساب محلياً على جهازك فقط (LocalStorage).</p>
+      <label>اسم المستخدم:</label><br><input id="regUser" type="text" style="width:100%;padding:8px;margin-top:6px"><br><br>
+      <label>كلمة المرور:</label><br><input id="regPass" type="password" style="width:100%;padding:8px;margin-top:6px"><br><br>
+      <button onclick="doRegister()" style="padding:10px 14px;background:var(--main);color:#fff;border:0;border-radius:4px;cursor:pointer">إنشاء</button>
+      <p id="regMsg" class="note"></p>
+    </div>
+  </div>
+  <aside class="sidebar"><div class="card ad-box">مكان إعلان</div></aside>
+</div>
+<footer class="footer"><div class="container">© 2025 صيانة وتركيب الستالايت</div></footer>
+<script src="auth.js"></script>
+<script>
+function doRegister(){
+  const u=document.getElementById('regUser').value.trim();
+  const p=document.getElementById('regPass').value;
+  const res = registerUser(u,p);
+  const msg = document.getElementById('regMsg');
+  if(res.ok){ msg.style.color='green'; msg.textContent='تم إنشاء الحساب. جاري التحويل...'; setTimeout(()=>location.href='index.html',800); } else { msg.style.color='red'; msg.textContent=res.msg; }
+}
+</script>
+</body>
+</html>

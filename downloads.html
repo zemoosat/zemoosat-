@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>الملفات - صيانة وتركيب الستالايت</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="header-inner"><div class="logo"><h1>📡 صيانة وتركيب الستالايت</h1></div><div class="auth-links" id="authLinks"></div></div></header>
+<nav class="topnav"><div class="container"><a href="index.html">الرئيسية</a><a href="updates.html">التحديثات</a><a href="keys.html">الشفرات</a><a href="receivers.html">الريسيفرات</a><a href="downloads.html">الملفات</a><a href="contact.html">اتصل بنا</a></div></nav>
+<div class="container main">
+  <div class="content">
+    <div class="card"><h2>روابط التحميل</h2><div id="fileList"><p class="note">إذا لم تظهر ملفات، ارفعها داخل مجلد <code>files/</code> في الريبو.</p></div></div>
+  </div>
+  <aside class="sidebar"><div class="card ad-box">مكان إعلان 300x250</div></aside>
+</div>
+<footer class="footer"><div class="container">© 2025 صيانة وتركيب الستالايت</div></footer>
+<script>
+// Attempt to list files by constructing known file names or showing note
+const fileList = document.getElementById('fileList');
+// Because GitHub Pages doesn't allow directory listing, instruct user how to add links manually
+fileList.innerHTML = '<p class="note">لإضافة ملفات للتحميل: قم برفع الملفات داخل مجلد <code>files/</code> في الريبو ثم أضف روابطها يدوياً داخل هذا الملف (downloads.html) أو افتح ملف <code>downloads.html</code> وعدل مكان <code>fileLinks</code>.</p>';
+</script>
+</body>
+</html>

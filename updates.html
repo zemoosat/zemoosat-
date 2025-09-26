@@ -1,35 +1,25 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>أحدث التحديثات - صيانة وتركيب الستالايت</title>
-  <link rel="stylesheet" href="style.css">
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>أحدث التحديثات - صيانة وتركيب الستالايت</title><link rel="stylesheet" href="style.css"></head>
 <body>
-  <header>
-    <h1>📡 صيانة وتركيب الستالايت</h1>
-    <nav>
-      <a href="index.html">الرئيسية</a>
-      <a href="updates.html">التحديثات</a>
-      <a href="keys.html">الشفرات</a>
-      <a href="receivers.html">الريسيفرات</a>
-      <a href="contact.html">اتصل بنا</a>
-    </nav>
-  </header>
-
-  <main>
-    <h2>📢 أحدث التحديثات</h2>
-    <ul>
-      <li>تحديث جديد لجهاز تايجر بتاريخ 25-09-2025</li>
-      <li>شفرات باقة AFN تعمل على معظم الأجهزة</li>
-      <li>إضافة سوفت وير جديد لأجهزة ستارسات</li>
-    </ul>
-  </main>
-
-  <footer>
-    <p>© 2025 صيانة وتركيب الستالايت</p>
-  </footer>
+<header>
+  <div class="header-inner"><div class="logo"><h1>📡 صيانة وتركيب الستالايت</h1></div><div class="auth-links" id="authLinks"></div></div>
+</header>
+<nav class="topnav"><div class="container"><a href="index.html">الرئيسية</a><a href="updates.html">التحديثات</a><a href="keys.html">الشفرات</a><a href="receivers.html">الريسيفرات</a><a href="downloads.html">الملفات</a><a href="contact.html">اتصل بنا</a></div></nav>
+<div class="container main">
+  <div class="content">
+    <div class="card"><h2>قائمة التحديثات</h2><ul>
+      <li>تحديث سوفت وير Tiger - 25-09-2025</li>
+      <li>ملف قنوات نايل سات - 20-09-2025</li>
+    </ul></div>
+  </div>
+  <aside class="sidebar">
+    <div class="card ad-box">مكان إعلان 300x250</div>
+    <div class="card"><h3>بحث سريع</h3><input placeholder="ابحث..."></div>
+  </aside>
+</div>
+<footer class="footer"><div class="container">© 2025 صيانة وتركيب الستالايت</div></footer>
+<script src="auth.js"></script>
+<script>const authRender=function(){const auth=document.getElementById('authLinks');const user=localStorage.getItem('sat_session_v1');if(user){auth.innerHTML='<span style="color:#fff;margin-left:8px'>مرحباً، '+user+'</span><button onclick="logoutUser()" style="margin-left:8px;padding:6px 10px;border-radius:4px;border:0;cursor:pointer">خروج</button>'}else{auth.innerHTML='<a href="login.html" style="color:#fff;text-decoration:none;margin-left:6px">تسجيل دخول</a><a href="register.html" style="color:#fff;text-decoration:none">إنشاء حساب</a>'}};authRender();</script>
 </body>
 </html>

@@ -1,31 +1,97 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>صيانة وتركيب الستالايت</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صيانة وتركيب الستالايت</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>📡 صيانة وتركيب الستالايت</h1>
-    <nav>
-      <a href="index.html">الرئيسية</a>
-      <a href="updates.html">التحديثات</a>
-      <a href="keys.html">الشفرات</a>
-      <a href="receivers.html">الريسيفرات</a>
-      <a href="contact.html">اتصل بنا</a>
-    </nav>
-  </header>
+<header>
+  <div class="header-inner">
+    <div class="logo"><h1>📡 صيانة وتركيب الستالايت</h1></div>
+    <div class="search"><input placeholder="ابحث في الأخبار أو الملفات..."></div>
+    <div class="auth-links" id="authLinks">
+      <!-- login/register will be injected -->
+    </div>
+  </div>
+</header>
 
-  <main>
-    <h2>أهلاً بك في موقع صيانة وتركيب الستالايت</h2>
-    <p>هنا ستجد كل ما يخص الستالايت من أخبار، شفرات، سوفت وير، وأجهزة الريسيفر.</p>
-  </main>
+<nav class="topnav"><div class="container">
+  <a href="contact.html">اتصل بنا</a>
+  <a href="downloads.html">الملفات</a>
+  <a href="receivers.html">الريسيفرات</a>
+  <a href="keys.html">الشفرات</a>
+  <a href="updates.html">أحدث التحديثات</a>
+  <a href="index.html">الرئيسية</a>
+</div></nav>
 
-  <footer>
-    <p>© 2025 صيانة وتركيب الستالايت</p>
-  </footer>
+<div class="container main">
+  <div class="content">
+    <div class="card">
+      <h2>أهم الأخبار</h2>
+      <div class="article">
+        <div style="flex:1">
+          <h3>تحديث سوفت وير جديد لجهاز تايجر</h3>
+          <p>يوفر التحديث الأخير تحسينات للأداء ودعم لقنوات إضافية.</p>
+        </div>
+        <div><span class="badge">جديد</span></div>
+      </div>
+      <div class="article">
+        <div style="flex:1">
+          <h3>ملف قنوات نايل سات مرتب - سبتمبر 2025</h3>
+          <p>ملف قنوات محدث مع تقسيم للأقسام والأسطوانة.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>الأقسام</h2>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px">
+        <a class="card" href="updates.html">أحدث التحديثات</a>
+        <a class="card" href="keys.html">الشفرات</a>
+        <a class="card" href="receivers.html">الريسيفرات</a>
+        <a class="card" href="downloads.html">الملفات والتحميلات</a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="sidebar">
+    <div class="card ad-box">مكان إعلان 300x250</div>
+    <div class="card">
+      <h3>آخر المشاركات</h3>
+      <ul>
+        <li><a href="updates.html">تحديث Tiger - 25-09-2025</a></li>
+        <li><a href="keys.html">شفرات Bein - 24-09-2025</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>روابط سريعة</h3>
+      <ul>
+        <li><a href="register.html">إنشاء حساب</a></li>
+        <li><a href="login.html">تسجيل دخول</a></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<footer class="footer">
+  <div class="container">© 2025 صيانة وتركيب الستالايت — جميع الحقوق محفوظة</div>
+</footer>
+
+<script src="auth.js"></script>
+<script>
+// render auth links
+function renderAuth(){
+  const auth = document.getElementById('authLinks');
+  const user = localStorage.getItem('sat_session_v1');
+  if(user){
+    auth.innerHTML = '<span style="color:#fff;margin-left:8px">مرحباً، '+user+'</span><button onclick="logoutUser()" style="margin-left:8px;padding:6px 10px;border-radius:4px;border:0;cursor:pointer">خروج</button>';
+  }else{
+    auth.innerHTML = '<a href="login.html" style="color:#fff;text-decoration:none;margin-left:6px">تسجيل دخول</a><a href="register.html" style="color:#fff;text-decoration:none">إنشاء حساب</a>';
+  }
+}
+renderAuth();
+</script>
 </body>
 </html>
